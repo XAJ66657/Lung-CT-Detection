@@ -1,8 +1,0 @@
-train: /storage/ll/datasets/dataset_20251208/train
-val: /storage/ll/datasets/dataset_20251208/val
-test: /storage/ll/datasets/dataset_20251208/val
-nc: 3  # 类别数量（根据实际肺部疾病类别调整）
-names: ["nodule",
-  "cancer",
-  "adenocarsinoma"
-]
