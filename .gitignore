@@ -8,3 +8,6 @@ runs/
 *.pt
 *.pth
 lung20251210/
+*.pt
+*.pth
+lung20251210/
