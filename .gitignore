@@ -5,3 +5,6 @@ venv/
 runs/
 *.pt
 .DS_Store
+*.pt
+*.pth
+lung20251210/
